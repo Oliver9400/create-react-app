@@ -8,7 +8,9 @@ export default function SetupScreen() {
   const { initAuth, signIn } = useGmail();
   const [clientId, setClientId] = useState(getOAuthClientId());
   const [apiKey, setApiKeyState] = useState(getApiKey());
-  const [step, setStep] = useState(getOAuthClientId() && getApiKey() ? 'connect' : 'keys');
+  const [step, setStep] = useState(
+    (getOAuthClientId() && getApiKey()) ? 'connect' : 'keys'
+  );
   const [error, setError] = useState('');
   const [authReady, setAuthReady] = useState(false);
 

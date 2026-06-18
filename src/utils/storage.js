@@ -6,11 +6,13 @@ const KEYS = {
   COMPLETED_TODOS: 'ep_completed_todos',
 };
 
-export const getApiKey = () => localStorage.getItem(KEYS.API_KEY) || '';
+export const getApiKey = () =>
+  localStorage.getItem(KEYS.API_KEY) || process.env.REACT_APP_CLAUDE_API_KEY || '';
 export const setApiKey = (key) => localStorage.setItem(KEYS.API_KEY, key);
 export const clearApiKey = () => localStorage.removeItem(KEYS.API_KEY);
 
-export const getOAuthClientId = () => localStorage.getItem(KEYS.OAUTH_CLIENT_ID) || '';
+export const getOAuthClientId = () =>
+  localStorage.getItem(KEYS.OAUTH_CLIENT_ID) || process.env.REACT_APP_GOOGLE_CLIENT_ID || '';
 export const setOAuthClientId = (id) => localStorage.setItem(KEYS.OAUTH_CLIENT_ID, id);
 
 export const getCachedEmails = () => {
