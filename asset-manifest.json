@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/create-react-app/static/css/main.30c74628.css",
+    "main.js": "/create-react-app/static/js/main.51f3bf32.js",
+    "index.html": "/create-react-app/index.html",
+    "main.30c74628.css.map": "/create-react-app/static/css/main.30c74628.css.map",
+    "main.51f3bf32.js.map": "/create-react-app/static/js/main.51f3bf32.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.30c74628.css",
+    "static/js/main.51f3bf32.js"
+  ]
+}
